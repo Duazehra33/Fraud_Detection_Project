@@ -1,0 +1,11 @@
+param_classifier,mean_test_score,std_test_score,rank_test_score,model
+"LogisticRegression(class_weight='balanced', max_iter=1500)",0.8013439445241656,0.11263554194323624,1,LogisticRegression
+"DecisionTreeClassifier(class_weight='balanced', random_state=42)",0.7592385620915033,0.043447684342475514,1,DecisionTreeClassifier
+"HistGradientBoostingClassifier(class_weight='balanced', random_state=42)",0.8266289571727693,0.09873444047862863,1,HistGradientBoostingClassifier
+"RandomForestClassifier(class_weight='balanced_subsample', n_jobs=-1,
+                       random_state=42)",0.8246420641880534,0.11451909942422633,1,RandomForestClassifier
+"DecisionTreeClassifier(class_weight='balanced', random_state=42)",0.5242955759364678,0.22213892902572277,2,DecisionTreeClassifier
+"LogisticRegression(class_weight='balanced', max_iter=1500)",0.7576269524992675,0.07999911205086643,2,LogisticRegression
+"RandomForestClassifier(class_weight='balanced_subsample', n_jobs=-1,
+                       random_state=42)",0.8221917088898284,0.12683623271308433,2,RandomForestClassifier
+"HistGradientBoostingClassifier(class_weight='balanced', random_state=42)",0.8224596369737801,0.08672425006325576,2,HistGradientBoostingClassifier
